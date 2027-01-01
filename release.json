@@ -2,11 +2,11 @@
     "nightly": {
         "OMNIBUS_RUBY_VERSION": "0802e9a5d73042ddfd297e3ba677742b75732fcb",
         "OMNIBUS_SOFTWARE_VERSION": "88voanrt8u20349fjwptehg04f8hjh",
-        "INTEGRATIONS_CORE_VERSION": "435229c2d6ff98dfd40f8ed93f7aec79cf04c1d4"
+        "INTEGRATIONS_CORE_VERSION": "45e968639da7fc79cb8e7fa23eef1298d6ce6ff8"
     },
     "daily": {
         "OMNIBUS_RUBY_VERSION": "0802e9a5d73042ddfd297e3ba677742b75732fcb",
         "OMNIBUS_SOFTWARE_VERSION": "88voanrt8u20349fjwptehg04f8hjh",
-        "INTEGRATIONS_CORE_VERSION": "435229c2d6ff98dfd40f8ed93f7aec79cf04c1d4"
+        "INTEGRATIONS_CORE_VERSION": "45e968639da7fc79cb8e7fa23eef1298d6ce6ff8"
     }
 }
